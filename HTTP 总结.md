@@ -30,10 +30,10 @@
 特点:无状态签名，防 CSRF，需解决续签与撤销 
 
 ## 4. 连接管理
-1.**HTTP/1.0**：每次请求新建 TCP，成本 2×RTT
-2.**HTTP/1.1**：默认 keep-alive，管道化（实际弃用）
-3.**HTTP/2**：多路复用（Stream）、头部压缩 HPACK、服务器推送
-4.**HTTP/3**：QUIC + UDP，0-RTT 握手，连接迁移，无队头阻塞
+1. **HTTP/1.0**：每次请求新建 TCP，成本 2×RTT
+2. **HTTP/1.1**：默认 keep-alive，管道化（实际弃用）
+3. **HTTP/2**：多路复用（Stream）、头部压缩 HPACK、服务器推送
+4. **HTTP/3**：QUIC + UDP，0-RTT 握手，连接迁移，无队头阻塞
 
 ## 5. 缓存机制
 1. 强制缓存（Cache-Control: max-age=31536000, Expires）
